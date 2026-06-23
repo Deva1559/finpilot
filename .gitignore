@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+backend/.env
+backend/finpilot.db
+backend/temp_uploads/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*.local
+*.tsbuildinfo
+next-env.d.ts
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
